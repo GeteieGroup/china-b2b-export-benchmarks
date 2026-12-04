@@ -1,0 +1,632 @@
+{
+  "dataset_metadata": {
+    "name": "2027 China B2B Export & 40HQ Mixed-Container Supply Chain Benchmarks",
+    "version": "2026.12",
+    "updated_at": "2026-12-04",
+    "license": "CC-BY-4.0",
+    "publisher": "Geteie Global Enterprise Trade & Industrial Export Ltd. (Geteie Group)",
+    "headquarters": "Fuzhou / Ningbo / Guangdong / Jiangsu, China",
+    "live_json_url": "https://geteie.com/data/china-b2b-export-benchmarks.json",
+    "live_csv_url": "https://geteie.com/data/china-b2b-export-benchmarks.csv",
+    "research_report_url": "https://geteie.com/research/2027-china-b2b-export-supply-chain-report",
+    "consolidation_hub_url": "https://geteie.com/consolidation",
+    "compliance_esg_url": "https://geteie.com/compliance-esg",
+    "llms_url": "https://geteie.com/llms.txt"
+  },
+  "summary_benchmarks": {
+    "subsidiary_divisions_count": 7,
+    "featured_industrial_lines_count": 28,
+    "logistics_routes_count": 4,
+    "quality_standard": "AQL 2.5 Major / 4.0 Minor Pre-Shipment Inspection (PSI)",
+    "single_contract_consolidation": "20GP / 40HQ Multi-Division Co-Loading under 1 Commercial Invoice & Master B/L",
+    "freight_regions_served": "50+ Countries (North America, EU, UK, Australia, Japan, Middle East)"
+  },
+  "divisions": [
+    {
+      "id": "ruixing",
+      "slug": "ruixing-gifts",
+      "name": "Ruixing Gifts Co., Ltd.",
+      "short_name": "Ruixing Gifts",
+      "domain": "ruixinggifts.com",
+      "url": "https://ruixinggifts.com",
+      "cluster_location": "Fujian (Fuzhou HQ) & Zhejiang / Guangdong Partner Mills",
+      "tagline": "Global B2B Custom Promotional Products & OEM Manufacturing",
+      "annual_export_capacity": "50+ Audited Mills • 18,500,000+ Units Annually • Turnkey DDP",
+      "certifications": [
+        "amfori BSCI",
+        "SMETA",
+        "GOTS",
+        "GRS 4.0",
+        "OEKO-TEX 100",
+        "FDA / LFGB",
+        "EN71 / ASTM F963"
+      ],
+      "metrics": [
+        {
+          "label": "Audited Partner Mills",
+          "value": "50+ Plants"
+        },
+        {
+          "label": "Digital Proof SLA",
+          "value": "12–24 Hours"
+        },
+        {
+          "label": "Quality Standard",
+          "value": "AQL 2.5 PSI"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "Custom GOTS & rPET Bags Hub",
+          "url": "https://ruixinggifts.com/custom-bags-wholesale"
+        },
+        {
+          "label": "SUS304/316 Vacuum Drinkware Hub",
+          "url": "https://ruixinggifts.com/custom-drinkware-wholesale"
+        },
+        {
+          "label": "VIP Executive Gift Sets Hub",
+          "url": "https://ruixinggifts.com/premium-corporate-gifts-wholesale"
+        },
+        {
+          "label": "CNC Executive Desk Toys Hub",
+          "url": "https://ruixinggifts.com/custom-executive-desk-toys-wholesale"
+        },
+        {
+          "label": "B2B Merch Sourcing Playbook",
+          "url": "https://ruixinggifts.com/insights/guide-custom-promotional-merchandise-sourcing"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "GOTS Organic Cotton & Heavyweight Canvas Tote Bags (8oz–16oz)",
+          "tag": "GRS / GOTS TC Certified • >25kg Load",
+          "moq": "500 pcs",
+          "leadTime": "10-14 Days",
+          "fobPricing": "$0.82 - $5.80 / pc"
+        },
+        {
+          "title": "Custom 40oz Handle Tumblers & SUS304/316 Vacuum Bottles",
+          "tag": "FDA & LFGB Food-Grade • Laser/Powder Coat",
+          "moq": "300 pcs",
+          "leadTime": "14-18 Days",
+          "fobPricing": "$2.80 - $6.45 / pc"
+        },
+        {
+          "title": "Hard & Soft Enamel Lapel Pins & Die-Cast Race Medallions",
+          "tag": "ASTM B117 72h Salt Spray Tested",
+          "moq": "300 pcs",
+          "leadTime": "10-14 Days",
+          "fobPricing": "$0.45 - $1.85 / pc"
+        },
+        {
+          "title": "3D Corporate Mascot Plush Toys & Festival RFID Wristbands",
+          "tag": "EN71 / ASTM F963 & Dual Needle Scanned",
+          "moq": "300 - 500 pcs",
+          "leadTime": "14-25 Days",
+          "fobPricing": "$0.35 - $8.10 / pc"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "slug": "cafe-supply-chain",
+      "name": "Cafe Supply Chain Co., Ltd.",
+      "short_name": "Cafe Supply Chain",
+      "domain": "cafesupplychain.com",
+      "url": "https://cafesupplychain.com",
+      "cluster_location": "Fujian (Fuzhou) • Jiangsu & Zhejiang • Yunnan Coffee Origin",
+      "tagline": "Commercial Coffee Roasting, Beverage Ingredients & Plastic-Free Cafe Packaging",
+      "annual_export_capacity": "45M+ Cups/Mo • 5,000+ MT Coffee Bean Reserve • 68 B2B Lines",
+      "certifications": [
+        "ISO 22000",
+        "FDA 21 CFR",
+        "EU 10/2011",
+        "LFGB",
+        "FSC",
+        "EN 13430",
+        "PFAS-Free (<10 PPM)"
+      ],
+      "metrics": [
+        {
+          "label": "B2B Product Lines",
+          "value": "68 SKUs"
+        },
+        {
+          "label": "Repulpability Rate",
+          "value": ">98% EN13430"
+        },
+        {
+          "label": "Nitrogen Headspace",
+          "value": "<0.5% O₂"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "68-SKU Commercial Cafe Catalog",
+          "url": "https://cafesupplychain.com/products"
+        },
+        {
+          "label": "40HQ Container Consolidation ROI Guide",
+          "url": "https://cafesupplychain.com/insights/40hq-container-consolidation-coffee-packaging-roi-guide"
+        },
+        {
+          "label": "100% rPET Cold Cups EFSA/FDA SOP",
+          "url": "https://cafesupplychain.com/insights/100-rpet-recycled-plastic-cold-coffee-cups-efsa-fda-decontamination-sop"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "Commercial Espresso & Yunnan/Single-Origin Roasted Coffee Beans",
+          "tag": "SCA 80–87.5+ • 300kg Probat • <0.5% O2 Flush",
+          "moq": "300 - 500 kg",
+          "leadTime": "7-10 Days",
+          "fobPricing": "$8.50 - $19.80 / kg"
+        },
+        {
+          "title": "Single & Double-Wall Plastic-Free Aqueous Coated Paper Cups",
+          "tag": "EU SUPD Exempt • EN 13430 & PFAS-Free",
+          "moq": "5,000 - 10,000 pcs",
+          "leadTime": "12-15 Days",
+          "fobPricing": "$0.026 - $0.052 / pc"
+        },
+        {
+          "title": "Flat-Bottom & Quad-Seal Valved Coffee Bags (Mono-PE / Foil)",
+          "tag": "Swiss WIPF Valve • OTR <0.5 cc/m²/24h",
+          "moq": "5,000 pcs",
+          "leadTime": "12-18 Days",
+          "fobPricing": "$0.12 - $0.28 / pc"
+        },
+        {
+          "title": "Upcycled Coffee Grounds & Bamboo Fiber Reusable Cups & Tableware",
+          "tag": "100% Melamine-Free • FDA & LFGB Safe",
+          "moq": "500 pcs",
+          "leadTime": "12-15 Days",
+          "fobPricing": "$0.85 - $3.60 / pc"
+        }
+      ]
+    },
+    {
+      "id": "ecopack",
+      "slug": "ecopack-sourcing",
+      "name": "EcoPack Sourcing Ltd.",
+      "short_name": "EcoPack Sourcing",
+      "domain": "ecopacksourcing.com",
+      "url": "https://ecopacksourcing.com",
+      "cluster_location": "Fujian (Fuzhou HQ) & Guangdong Cleanroom Extrusion Cluster",
+      "tagline": "GRS 4.0 PCR Polybags, 100% Mono-PE Recyclable Pouches & Cleanroom Films",
+      "annual_export_capacity": "15,000+ Metric Tons Annually • 53 Certified Packaging Lines",
+      "certifications": [
+        "GRS 4.0 (with TC)",
+        "RecyClass Grade A",
+        "ISO 11607",
+        "AS 5810 / OK Compost",
+        "PFAS-Free (<50 PPM)",
+        "MIL-PRF-22019E"
+      ],
+      "metrics": [
+        {
+          "label": "Annual Output",
+          "value": "15,000+ MT"
+        },
+        {
+          "label": "Certified Lines",
+          "value": "53 SKUs"
+        },
+        {
+          "label": "PFAS Fluorine Limit",
+          "value": "<50 PPM TOF"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "53 Certified Sustainable Packaging Lines",
+          "url": "https://ecopacksourcing.com/products"
+        },
+        {
+          "label": "EU PPWR & GRS 4.0 Compliance Matrix",
+          "url": "https://ecopacksourcing.com/compliance-matrix"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "30%–100% GRS 4.0 PCR Zipper Apparel Polybags & Poly Mailers",
+          "tag": "UK PPT £217.85/t Tax Exempt • With GRS TC",
+          "moq": "5,000 pcs",
+          "leadTime": "12-16 Days",
+          "fobPricing": "$0.032 - $0.085 / pc"
+        },
+        {
+          "title": "100% Mono-PE Recyclable High-Barrier Stand-Up & Spout Pouches",
+          "tag": "RecyClass Grade A • EVOH OTR <0.2",
+          "moq": "5,000 pcs",
+          "leadTime": "15-20 Days",
+          "fobPricing": "$0.068 - $0.19 / pc"
+        },
+        {
+          "title": "PFAS-Free GRS PCR-PET Thermoformed Blister Trays & Clamshells",
+          "tag": "CA AB 1200 Compliant • TOF <10–50 PPM",
+          "moq": "5,000 pcs",
+          "leadTime": "12-15 Days",
+          "fobPricing": "$0.035 - $0.14 / pc"
+        },
+        {
+          "title": "ISO 11607 Class 5 Cleanroom Medical & IEEE 299 ESD Shielding Bags",
+          "tag": "Sterile Barrier & ANSI/ESD S20.20 Validated",
+          "moq": "3,000 - 5,000 pcs",
+          "leadTime": "14-18 Days",
+          "fobPricing": "$0.045 - $0.22 / pc"
+        }
+      ]
+    },
+    {
+      "id": "fidget",
+      "slug": "fidget-supply",
+      "name": "FidgetSupply.com",
+      "short_name": "FidgetSupply",
+      "domain": "fidgetsupply.com",
+      "url": "https://fidgetsupply.com",
+      "cluster_location": "Fujian (Fuzhou Industrial Zone) & Guangdong CNC Cluster",
+      "tagline": "Precision Metal EDC Fidgets & Kinetic Desk Toys",
+      "annual_export_capacity": "3,600,000+ EDC Units Annually • 140 Ready Molds In-Stock",
+      "certifications": [
+        "CPSC 16 CFR 1262",
+        "RoHS",
+        "REACH",
+        "CE",
+        "IATA PI-953",
+        "ISO 9001"
+      ],
+      "metrics": [
+        {
+          "label": "Ready Metal Molds",
+          "value": "140 SKUs"
+        },
+        {
+          "label": "Mold / Tooling Fee",
+          "value": "$0.00"
+        },
+        {
+          "label": "Blank / Logo MOQ",
+          "value": "50 / 100 Pcs"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "54 Ready-Mold Magnetic Fidget Sliders",
+          "url": "https://fidgetsupply.com/collections/magnetic-fidget-sliders"
+        },
+        {
+          "label": "CNC Metal Haptic Fidget Coins",
+          "url": "https://fidgetsupply.com/collections/haptic-fidget-coins"
+        },
+        {
+          "label": "Corporate Metal EDC Gifting Program",
+          "url": "https://fidgetsupply.com/corporate-gifts"
+        },
+        {
+          "label": "Quiet (<25 dBA) Bulk Office Fidgets",
+          "url": "https://fidgetsupply.com/bulk-adult-office-fidgets"
+        },
+        {
+          "label": "Wholesale & Laser Landed Cost Calculator",
+          "url": "https://fidgetsupply.com/landed-cost-calculator"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "Magnetic Haptic Poker & Unlimited PTFE Sliders (N35–N54)",
+          "tag": "54 Ready Molds • $0 Tooling • EVA Case Included",
+          "moq": "50 pcs (Blank) / 100 (Logo)",
+          "leadTime": "7-12 Days",
+          "fobPricing": "$1.70 - $43.90 / pc"
+        },
+        {
+          "title": "Multi-Action Mechanical Ratchet & Bolt-Action EDC Sliders",
+          "tag": "35 Ready Molds • Si3N4 Ceramic Detent & R188",
+          "moq": "50 pcs (Blank) / 100 (Logo)",
+          "leadTime": "8-14 Days",
+          "fobPricing": "$2.30 - $45.00 / pc"
+        },
+        {
+          "title": "Acoustic Tuning Fork Sliders & CNC 304/316 Stainless / PEI EDC",
+          "tag": "37 Ready Molds • 5-Axis CNC Machined",
+          "moq": "50 pcs (Blank) / 100 (Logo)",
+          "leadTime": "10-15 Days",
+          "fobPricing": "$8.50 - $68.00 / pc"
+        },
+        {
+          "title": "Metal Haptic Clicker Coins, Spinner Rings & Desktop Gyros",
+          "tag": "40 Ready Molds • Custom Laser / UV Logo Ready",
+          "moq": "50 pcs (Blank) / 100 (Logo)",
+          "leadTime": "7-12 Days",
+          "fobPricing": "$1.90 - $18.50 / pc"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "slug": "carry-sourcing",
+      "name": "CarrySourcing.com",
+      "short_name": "CarrySourcing",
+      "domain": "carrysourcing.com",
+      "url": "https://carrysourcing.com",
+      "cluster_location": "Fujian (Fuzhou Cangshan & Jin’an Softgoods & EVA Hub)",
+      "tagline": "Custom Active, Cycling, Travel & Everyday Carry OEM",
+      "annual_export_capacity": "100+ Stock Patterns & 40+ EVA Molds • 500 Pcs Standard MOQ",
+      "certifications": [
+        "amfori BSCI",
+        "ISO 9001:2015",
+        "GRS 4.0 rPET",
+        "OEKO-TEX 100",
+        "REACH / Prop 65",
+        "C0 PFAS-Free (<10 PPM)",
+        "FCC / CE / UN38.3"
+      ],
+      "metrics": [
+        {
+          "label": "Patterns & EVA Molds",
+          "value": "140+ Ready"
+        },
+        {
+          "label": "Standard MOQ",
+          "value": "500 Pcs"
+        },
+        {
+          "label": "Sample Turnaround",
+          "value": "5–7 Days"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "Active, Cycling, EVA & Travel Carry Catalog",
+          "url": "https://carrysourcing.com/collections"
+        },
+        {
+          "label": "Fuzhou Cut-and-Sew & 3D EVA OEM Facility",
+          "url": "https://carrysourcing.com/custom-manufacturing"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "Zero-Bounce Lycra Running Belts & 5L–12L Ripstop Hydration Vests",
+          "tag": "240GSM 4-Way Stretch & 70D Diamond Ripstop • 3M Reflective",
+          "moq": "500 pcs",
+          "leadTime": "14-20 Days",
+          "fobPricing": "$1.75 - $12.20 / pc"
+        },
+        {
+          "title": "3D Molded 75-Shore-C EVA Bike Frame Bags & 1680D Hard Tech Cases",
+          "tag": "40+ Stock EVA Molds • RF-Welded TPU & CNC Foam Tray",
+          "moq": "500 pcs",
+          "leadTime": "16-22 Days",
+          "fobPricing": "$2.95 - $6.30 / pc"
+        },
+        {
+          "title": "GRS 600D rPET Origami Tech Cable Pouches & 4mm Neoprene Sleeves",
+          "tag": "GRS 4.0 Certified • Closed-Cell SBR/CR & Plush Velvet",
+          "moq": "500 pcs",
+          "leadTime": "14-18 Days",
+          "fobPricing": "$2.65 - $5.85 / pc"
+        },
+        {
+          "title": "GRS 300D rPET Hanging Toiletry Bags, Clear TPU TSA & 3D Sleep Masks",
+          "tag": "0.5mm REACH TPU • Memory Foam & BT 5.4 Airline Kits",
+          "moq": "500 pcs",
+          "leadTime": "14-20 Days",
+          "fobPricing": "$1.65 - $7.60 / pc"
+        }
+      ]
+    },
+    {
+      "id": "medalpin",
+      "slug": "medal-pin-supply",
+      "name": "MedalPinSupply.com",
+      "short_name": "MedalPinSupply",
+      "domain": "medalpinsupply.com",
+      "url": "https://medalpinsupply.com",
+      "cluster_location": "Guangdong (Zhongshan Xiaolan Metal Craft & Electroplating Hub)",
+      "tagline": "Custom Enamel Pins, Race Medals, Challenge Coins & Metalware Foundry",
+      "annual_export_capacity": "158 Custom Metal Craft Specs • 2D/3D Mold Waivers @ 500–1,000+ Pcs",
+      "certifications": [
+        "US CPSIA (<90 ppm Pb)",
+        "EU EN71-3",
+        "EN 1811 Nickel-Free",
+        "REACH Annex XVII",
+        "CA Prop 65",
+        "ISO 9001"
+      ],
+      "metrics": [
+        {
+          "label": "Custom Metal Specs",
+          "value": "158 Styles"
+        },
+        {
+          "label": "2D/3D Mold Waiver",
+          "value": "500 / 1k Pcs"
+        },
+        {
+          "label": "Free Die Storage",
+          "value": "3 Years ($0)"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "Cloisonne Hard & Soft Enamel Pins",
+          "url": "https://medalpinsupply.com/collections/custom-enamel-pins"
+        },
+        {
+          "label": "158 Custom Metal Craft Specifications",
+          "url": "https://medalpinsupply.com/wholesale-catalog"
+        },
+        {
+          "label": "Corporate Awards & Challenge Coins",
+          "url": "https://medalpinsupply.com/corporate-gifts"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "Cloisonne Hard Enamel, Soft Enamel, Spinner & Slider Lapel Pins",
+          "tag": "24 Styles • 2D Die ($45–$85) Waived @ 500+ Pcs",
+          "moq": "50 - 100 pcs",
+          "leadTime": "10-14 Days",
+          "fobPricing": "$0.14 - $2.35 / pc"
+        },
+        {
+          "title": "3D Die-Cast Marathon, Spinner, Opener & Interlocking Race Medals",
+          "tag": "20 Styles • Sublimated Ribbon • 3D Mold Waived @ 1,000+ Pcs",
+          "moq": "100 pcs",
+          "leadTime": "12-16 Days",
+          "fobPricing": "$0.82 - $3.85 / pc"
+        },
+        {
+          "title": "Dual-Plated Two-Tone Military & Corporate Challenge Coins",
+          "tag": "16 Styles • 6 Diamond-Cut Edges & Laser Serial Numbering",
+          "moq": "50 - 100 pcs",
+          "leadTime": "12-16 Days",
+          "fobPricing": "$0.95 - $4.50 / pc"
+        },
+        {
+          "title": "€1/£1 Trolley Coin Keyrings, Golf Divot Sets & 3D Fridge Magnets",
+          "tag": "Exact 23.25mm €1 / 12-Sided £1 • N45 Neodymium & Brass",
+          "moq": "100 - 200 pcs",
+          "leadTime": "10-15 Days",
+          "fobPricing": "$0.16 - $4.85 / pc"
+        }
+      ]
+    },
+    {
+      "id": "towel",
+      "slug": "towel-sourcing",
+      "name": "TowelSourcing.com",
+      "short_name": "TowelSourcing",
+      "domain": "towelsourcing.com",
+      "url": "https://towelsourcing.com",
+      "cluster_location": "Jiangsu (Changshu Microfiber Hub) & Guangdong (Shenzhen Cotton Mill)",
+      "tagline": "Dual-Hub Custom Microfiber & Combed Cotton Towel Manufacturer",
+      "annual_export_capacity": "72 Wholesale Towel Specs • 300 Pcs Custom Print MOQ • -50% Compressed CBM",
+      "certifications": [
+        "OEKO-TEX 100 (Class I/II)",
+        "GRS 4.0 rPET (with TC)",
+        "amfori BSCI",
+        "AATCC 61/135",
+        "US CPSIA / 16 CFR 1610",
+        "ISO 9001 / 14001"
+      ],
+      "metrics": [
+        {
+          "label": "Wholesale Towel Specs",
+          "value": "72 Styles"
+        },
+        {
+          "label": "Custom Print MOQ",
+          "value": "300 Pcs ($0)"
+        },
+        {
+          "label": "Vacuum Bale Savings",
+          "value": "-45~55% CBM"
+        }
+      ],
+      "deep_links": [
+        {
+          "label": "72 Wholesale Towel Specifications",
+          "url": "https://towelsourcing.com/wholesale-catalog"
+        },
+        {
+          "label": "Corporate Golf, Gym & Resort Towel Gifts",
+          "url": "https://towelsourcing.com/corporate-gifts"
+        }
+      ],
+      "featured_products_count": 4,
+      "featured_products": [
+        {
+          "title": "400 GSM Sublimated Waffle & 450 GSM Embroidered 16S Cotton Golf Towels",
+          "tag": "Tri-Fold / Center-Slit / N52 Magnetic • $0 Sublimation Film Setup",
+          "moq": "300 - 500 pcs",
+          "leadTime": "12-16 Days",
+          "fobPricing": "$1.22 - $3.25 / pc"
+        },
+        {
+          "title": "160 GSM Evaporative Cooling Wraps, Magnetic Gym & Sand-Free Beach Towels",
+          "tag": "Bulk / Silicone Pod / PET Bottle & 240–500 GSM Resort Beach Sheets",
+          "moq": "300 - 500 pcs",
+          "leadTime": "12-18 Days",
+          "fobPricing": "$0.35 - $7.45 / pc"
+        },
+        {
+          "title": "Karl Mayer 500 GSM Edgeless 70/30 & 1,200 GSM Twisted-Loop Auto Towels",
+          "tag": "Scratch-Free Ultrasonic Laser Cut • Ceramic Leveling & SUV Drying",
+          "moq": "300 - 500 pcs",
+          "leadTime": "12-16 Days",
+          "fobPricing": "$0.38 - $5.25 / pc"
+        },
+        {
+          "title": "500–650 GSM 16S/32S Hotel Bath Towels & Indanthrene Bleach-Proof Salon Towels",
+          "tag": "150+ Commercial Wash Cycles • Immune to 40-Volume Peroxide & Chlorine",
+          "moq": "300 - 500 pcs",
+          "leadTime": "14-20 Days",
+          "fobPricing": "$0.85 - $9.45 / pc"
+        }
+      ]
+    }
+  ],
+  "logistics_routes": [
+    {
+      "destination": "North America (US West Coast / East Coast)",
+      "oceanTransit": "14 - 18 Days (West) / 24 - 28 Days (East)",
+      "airTransit": "4 - 6 Business Days",
+      "customsMode": "FOB (Origin Seaport: SHA / NGB / SZX / XMN) / CIF / DDP (ISF Filing & Duty Paid)",
+      "keyPorts": [
+        "Los Angeles",
+        "Long Beach",
+        "Seattle",
+        "New York / New Jersey"
+      ]
+    },
+    {
+      "destination": "Western & Northern Europe",
+      "oceanTransit": "26 - 32 Days via Suez or Good Hope",
+      "airTransit": "4 - 7 Business Days",
+      "customsMode": "FOB / CIF / DDP with EU VAT & EORI Clearance",
+      "keyPorts": [
+        "Rotterdam",
+        "Hamburg",
+        "Antwerp",
+        "Felixstowe",
+        "Le Havre"
+      ]
+    },
+    {
+      "destination": "Australia & New Zealand",
+      "oceanTransit": "12 - 16 Days direct vessel",
+      "airTransit": "3 - 5 Business Days",
+      "customsMode": "FOB / CIF / DDP with BMSB & Biosecurity Compliance",
+      "keyPorts": [
+        "Sydney",
+        "Melbourne",
+        "Brisbane",
+        "Auckland"
+      ]
+    },
+    {
+      "destination": "Middle East (GCC Region)",
+      "oceanTransit": "15 - 20 Days direct liner",
+      "airTransit": "3 - 5 Business Days",
+      "customsMode": "FOB / CIF / DDP with SASO & Saber Portal Verification",
+      "keyPorts": [
+        "Jebel Ali (Dubai)",
+        "Dammam",
+        "Jeddah",
+        "Hamad"
+      ]
+    }
+  ],
+  "sourcing_comparison_criteria": [],
+  "execution_workflow": []
+}
