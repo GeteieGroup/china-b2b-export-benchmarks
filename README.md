@@ -38,6 +38,9 @@ Machine-readable holding group dataset uniting 7 audited Chinese industrial manu
 - **Coffee Roastery & Plastic-Free Cafe Packaging**: https://github.com/cafesupplychain/cafe-packaging-benchmarks (`cafesupplychain.com`)
 - **Cleanroom PCR & Mono-Material Sustainable Packaging**: https://github.com/EcoPackSourcing/sustainable-packaging-benchmarks (`ecopacksourcing.com`)
 - **CNC Metal EDC & Tactile Desk Hardware**: https://github.com/FidgetSupply/metal-fidget-benchmarks (`fidgetsupply.com`)
+- **Custom Active, Cycling & 3D EVA Carry OEM**: https://github.com/carrysourcing/custom-carry-benchmarks (`carrysourcing.com`)
+- **Enamel Pins, Race Medals & Challenge Coins**: https://github.com/MedalPinSupply/medal-pin-benchmarks (`medalpinsupply.com`)
+- **Dual-Hub Microfiber & Combed Cotton Towels**: https://github.com/TowelSourcing/towel-textile-benchmarks (`towelsourcing.com`)
 
 ## Citation (CC-BY-4.0)
 ```markdown
