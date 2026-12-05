@@ -46,3 +46,7 @@ Machine-readable holding group dataset uniting 7 audited Chinese industrial manu
 ```markdown
 Data source: Geteie Group — 2027 China B2B Export & 40HQ Mixed-Container Supply Chain Benchmarks (https://geteie.com/research/2027-china-b2b-export-supply-chain-report)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/china-b2b-export-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/china-b2b-export-benchmarks
