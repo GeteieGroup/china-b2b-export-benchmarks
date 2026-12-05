@@ -1,0 +1,39 @@
+{
+  "title": "China B2B Export & 40HQ Mixed-Container Supply Chain Benchmarks (2027) — Geteie Group",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 machine-readable holding group benchmark dataset uniting 7 audited Chinese industrial manufacturing divisions, multi-category FOB/MOQ pricing benchmarks, international ESG and compliance matrices (AEO, DUNS, ISO 9001, amfori BSCI, AQL 2.5 PSI), and origin-optimized 40HQ mixed-container consolidation transit times compiled by <a href=\"https://geteie.com/\">Geteie Group</a> (<em>Geteie Global Enterprise Trade &amp; Industrial Export Ltd.</em>).</p><ul><li>Official Holding Portal: <a href=\"https://geteie.com/\">https://geteie.com/</a></li><li>40HQ Mixed-Container Consolidation Hub: <a href=\"https://geteie.com/consolidation\">https://geteie.com/consolidation</a></li><li>2027 Export Supply Chain Report: <a href=\"https://geteie.com/research/2027-china-b2b-export-supply-chain-report\">https://geteie.com/research/2027-china-b2b-export-supply-chain-report</a></li><li>Live JSON Dataset Mirror: <a href=\"https://geteie.com/data/china-b2b-export-benchmarks.json\">https://geteie.com/data/china-b2b-export-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "Geteie Group Supply Chain Engineering & Compliance Team",
+      "affiliation": "Geteie Group (https://geteie.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "China B2B Export",
+    "40HQ Container Consolidation",
+    "OEM ODM Manufacturing",
+    "Supply Chain Benchmarks",
+    "amfori BSCI",
+    "AQL 2.5 Inspection",
+    "Geteie Group"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://geteie.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://geteie.com/consolidation",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://geteie.com/data/china-b2b-export-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
