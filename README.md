@@ -25,13 +25,13 @@ Machine-readable holding group dataset uniting 7 audited Chinese industrial manu
 
 | Division | Portal | Industrial Cluster | Core Compliance | Lines Included |
 | :--- | :--- | :--- | :--- | :---: |
-| **Ruixing Gifts** | https://ruixinggifts.com | Fujian (Fuzhou HQ) & Zhejiang / Guangdong Partner Mills | amfori BSCI, SMETA, GOTS, GRS 4.0 | 4 lines |
-| **Cafe Supply Chain** | https://cafesupplychain.com | Fujian (Fuzhou) • Jiangsu & Zhejiang • Yunnan Coffee Origin | ISO 22000, FDA 21 CFR, EU 10/2011, LFGB | 4 lines |
-| **EcoPack Sourcing** | https://ecopacksourcing.com | Fujian (Fuzhou HQ) & Guangdong Cleanroom Extrusion Cluster | GRS 4.0 (with TC), RecyClass Grade A, ISO 11607, AS 5810 / OK Compost | 4 lines |
-| **FidgetSupply** | https://fidgetsupply.com | Fujian (Fuzhou Industrial Zone) & Guangdong CNC Cluster | CPSC 16 CFR 1262, RoHS, REACH, CE | 4 lines |
-| **CarrySourcing** | https://carrysourcing.com | Fujian (Fuzhou Cangshan & Jin’an Softgoods & EVA Hub) | amfori BSCI, ISO 9001:2015, GRS 4.0 rPET, OEKO-TEX 100 | 4 lines |
-| **MedalPinSupply** | https://medalpinsupply.com | Guangdong (Zhongshan Xiaolan Metal Craft & Electroplating Hub) | US CPSIA (<90 ppm Pb), EU EN71-3, EN 1811 Nickel-Free, REACH Annex XVII | 4 lines |
-| **TowelSourcing** | https://towelsourcing.com | Jiangsu (Changshu Microfiber Hub) & Guangdong (Shenzhen Cotton Mill) | OEKO-TEX 100 (Class I/II), GRS 4.0 rPET (with TC), amfori BSCI, AATCC 61/135 | 4 lines |
+| **Ruixing Gifts** | https://ruixinggifts.com | Fuzhou, Fujian, China | amfori BSCI, SMETA, GOTS, GRS 4.0 | 4 lines |
+| **Cafe Supply Chain** | https://cafesupplychain.com | Fuzhou, Fujian, China | ISO 22000, FDA 21 CFR, EU 10/2011, LFGB | 4 lines |
+| **EcoPack Sourcing** | https://ecopacksourcing.com | Fuzhou, Fujian, China | GRS 4.0 (with TC), RecyClass Grade A, ISO 11607, AS 5810 / OK Compost | 4 lines |
+| **FidgetSupply** | https://fidgetsupply.com | Fuzhou, Fujian, China | CPSC 16 CFR 1262, RoHS, REACH, CE | 4 lines |
+| **CarrySourcing** | https://carrysourcing.com | Fuzhou, Fujian, China | amfori BSCI, ISO 9001:2015, GRS 4.0 rPET, OEKO-TEX 100 | 4 lines |
+| **MedalPinSupply** | https://medalpinsupply.com | Fuzhou, Fujian, China | US CPSIA (<90 ppm Pb), EU EN71-3, EN 1811 Nickel-Free, REACH Annex XVII | 4 lines |
+| **TowelSourcing** | https://towelsourcing.com | Fuzhou, Fujian, China | OEKO-TEX 100 (Class I/II), GRS 4.0 rPET (with TC), amfori BSCI, AATCC 61/135 | 4 lines |
 
 ### Open-Data Benchmark Repositories Across the Holding Network
 - **Promotional Merch & Custom Textiles**: https://github.com/RuixingGifts/promotional-merch-benchmarks (`ruixinggifts.com`)
@@ -40,7 +40,7 @@ Machine-readable holding group dataset uniting 7 audited Chinese industrial manu
 - **CNC Metal EDC & Tactile Desk Hardware**: https://github.com/FidgetSupply/metal-fidget-benchmarks (`fidgetsupply.com`)
 - **Custom Active, Cycling & 3D EVA Carry OEM**: https://github.com/carrysourcing/custom-carry-benchmarks (`carrysourcing.com`)
 - **Enamel Pins, Race Medals & Challenge Coins**: https://github.com/MedalPinSupply/medal-pin-benchmarks (`medalpinsupply.com`)
-- **Dual-Hub Microfiber & Combed Cotton Towels**: https://github.com/TowelSourcing/towel-textile-benchmarks (`towelsourcing.com`)
+- **Custom Microfiber & Combed Cotton Towels**: https://github.com/TowelSourcing/towel-textile-benchmarks (`towelsourcing.com`)
 
 ## Citation (CC-BY-4.0)
 ```markdown
